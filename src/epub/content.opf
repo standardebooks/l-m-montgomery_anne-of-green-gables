@@ -31,15 +31,15 @@
 		<dc:title id="title">Anne of Green Gables</dc:title>
 		<meta property="file-as" refines="#title">Anne of Green Gables</meta>
 		<dc:subject id="subject-1">Young women--Fiction</dc:subject>
-		<dc:subject id="subject-2">Domestic fiction</dc:subject>
-		<dc:subject id="subject-3">Autobiographical fiction</dc:subject>
-		<dc:subject id="subject-4">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008114026</meta>
+		<dc:subject id="subject-2">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh86004353</meta>
+		<dc:subject id="subject-3">Autobiographical fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85048066</meta>
+		<dc:subject id="subject-4">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2003003087</meta>
 		<meta property="schema:genre">Children’s</meta>
